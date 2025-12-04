@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Jangam Namdev — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="theme-neon">
+  <!-- NAVBAR -->
+  <header class="nav">
+    <a class="brand" href="#hero"><span class="logo">JN</span><span class="name">Jangam Namdev</span></a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#summary">Summary</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#internship">Internship</a>
+      <a href="#awards">Awards</a>
+      <a href="#contact">Contact</a>
+      <button id="resumeBtn" class="btn-outline">View Resume</button>
+    </nav>
+
+    <div class="nav-actions">
+      <button id="themeToggle" title="Toggle accent">🎛</button>
+      <button id="menuBtn" aria-label="menu">☰</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="hero" class="hero">
+    <div class="hero-inner">
+      <div class="hero-left">
+        <h1 class="glow">Hi — I'm <span class="accent">Jangam Namdev</span></h1>
+        <p class="lead">Software Developer · AI/ML Enthusiast · Android Developer</p>
+        <p class="muted">Komurambheem Asifabad, Telangana • <a href="mailto:jangamnamdev4@gmail.com">jangamnamdev4@gmail.com</a> • <a href="tel:7569463042">7569463042</a></p>
+
+        <div class="hero-ctas">
+          <a class="btn-primary" href="#projects">See Projects</a>
+          <a class="btn-ghost" id="downloadResume" href="Namdev_Resume[1].pdf" download>Download Resume</a>
+        </div>
+
+        <div class="badges">
+          <span class="badge">YOLOv8</span>
+          <span class="badge">EfficientNet-B0</span>
+          <span class="badge">Android (Java)</span>
+          <span class="badge">PyTorch · OpenCV</span>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="photo-card floating">
+          <img src="profile-placeholder.jpg" alt="profile photo (replace me)" />
+          <div class="photo-glow"></div>
+        </div>
+
+        <div class="stats">
+          <div class="stat">
+            <div class="num">71.6%</div>
+            <div class="label">mAP@50 (Pothole)</div>
+          </div>
+          <div class="stat">
+            <div class="num">90%</div>
+            <div class="label">Fault Detection Acc.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUMMARY -->
+  <section id="summary" class="section container reveal">
+    <h2>Objective & Summary</h2>
+    <p class="card">
+      Motivated Software Developer with strong knowledge of C, Java, Data Structures, Algorithms, and web
+      development. Passionate about AI/ML and driven to build scalable, high-quality software solutions while
+      contributing to innovative and impactful projects.
+    </p>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section container reveal">
+    <h2>Technical Skills</h2>
+    <div class="chip-row">
+      <span class="chip">C</span>
+      <span class="chip">Java</span>
+      <span class="chip">Python</span>
+      <span class="chip">HTML / CSS / JS</span>
+      <span class="chip">Oracle SQL</span>
+      <span class="chip">Android Studio</span>
+      <span class="chip">PyTorch</span>
+      <span class="chip">OpenCV</span>
+      <span class="chip">Git</span>
+      <span class="chip">CUDA (RTX 3050)</span>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section container reveal">
+    <h2>Projects</h2>
+
+    <div class="grid">
+      <article class="project neon-card">
+        <h3>Pothole Detection Using YOLOv8</h3>
+        <p>Realtime pothole detection on images & video using a custom dataset. Achieved <strong>mAP@50: 71.6%</strong>, precision: 92%, recall: 64.4% (trained on RTX 3050).</p>
+        <p class="meta">Tech: Python · YOLOv8 · PyTorch · OpenCV · Roboflow · CUDA</p>
+      </article>
+
+      <article class="project neon-card">
+        <h3>Accident Detection (Android)</h3>
+        <p>Android app that detects accidents using accelerometer & GPS, sends real-time SMS with location. Background monitoring & user-friendly UI.</p>
+        <p class="meta">Tech: Java · Android Studio · Sensors · Google Location Services · SMS Manager</p>
+      </article>
+
+      <article class="project neon-card">
+        <h3>Fault Detection & Classification (EfficientNet-B0)</h3>
+        <p>Automated fault detection for power distribution networks. Addressed class imbalance with weighted sampling & augmentations. Achieved ~90% accuracy and strong recall for faulty class (F1: 0.82).</p>
+        <p class="meta">Tech: Python · EfficientNet-B0 · PyTorch · OpenCV</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- INTERNSHIP -->
+  <section id="internship" class="section container reveal">
+    <h2>Internship</h2>
+
+    <div class="card neon-card">
+        <h3>Center of Excellence in Artificial Intelligence & Machine Learning — Osmania University</h3>
+        <p>Role: <strong>AI/ML Intern</strong></p>
+
+        <ul class="proj-metrics">
+            <li>Developed an end-to-end deep learning pipeline for fault detection using EfficientNet-B0 optimized for real-time deployment.</li>
+            <li>Performed dataset cleaning, augmentation, and normalization, improving generalization across fault categories.</li>
+            <li>Implemented weighted loss functions & sampling techniques to overcome severe class imbalance.</li>
+            <li>Used Grad-CAM visualizations to interpret model behavior and diagnose misclassifications.</li>
+            <li>Automated model training, validation, and evaluation using custom PyTorch scripts.</li>
+            <li>Built a real-time inference module with OpenCV for frame-by-frame fault detection.</li>
+            <li>Applied LR schedulers, early stopping, and regularization to boost performance.</li>
+            <li>Achieved <strong>90% overall accuracy</strong> and significantly improved faulty-class recall (F1-score: 0.82).</li>
+            <li>Documented experiment workflows and presented final results to senior ML researchers.</li>
+            <li>Practiced MLOps-style experiment tracking and version control using Git.</li>
+        </ul>
+    </div>
+</section>
+
+
+  <!-- AWARDS -->
+  <section id="awards" class="section container reveal">
+    <h2>Honors & Awards</h2>
+    <ul class="list">
+      <li>All India Rank 4000 — JEE Advanced 2021</li>
+      <li>Rank 6000 — TS EAMCET 2022</li>
+      <li>Best All-Rounder (School)</li>
+    </ul>
+  </section>
+
+  <!-- ROLES -->
+  <section class="section container reveal">
+    <h2>Roles & Responsibilities</h2>
+    <ul class="list">
+      <li>Member — Code Garage, OUCE</li>
+      <li>NSS Volunteer</li>
+      <li>School leadership & public speaking</li>
+    </ul>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section container reveal">
+    <h2>Contact</h2>
+    <div class="contact-grid">
+      <div class="contact-card neon-card">
+        <h3>Get in touch</h3>
+        <p><strong>Email:</strong> <a href="mailto:jangamnamdev4@gmail.com">jangamnamdev4@gmail.com</a></p>
+        <p><strong>Phone:</strong> <a href="tel:7569463042">7569463042</a></p>
+        <p><strong>LinkedIn:</strong> <a target="_blank" rel="noopener" href="https://linkedin.com/in/jangam-namdev-668175293">linkedin.com/in/jangam-namdev-668175293</a></p>
+      </div>
+
+      <form class="contact-form neon-card" onsubmit="sendMail(event)">
+        <input id="cname" type="text" placeholder="Your name" required />
+        <input id="cemail" type="email" placeholder="Your email" required />
+        <textarea id="cmsg" rows="5" placeholder="Message" required></textarea>
+        <div class="form-row">
+          <button class="btn-primary" type="submit">Send Email</button>
+          <button type="button" class="btn-outline" id="viewResumeSmall">View Resume</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- RESUME MODAL -->
+  <div id="resumeModal" class="modal" aria-hidden="true">
+    <div class="modal-inner">
+      <button id="closeResume" class="modal-close" aria-label="Close">✕</button>
+      <iframe id="resumeFrame" src="Namdev_Resume[1].pdf" title="Resume" frameborder="0"></iframe>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div>© <span id="year"></span> Jangam Namdev</div>
+    <div class="muted">Built with ❤️ · Dark Neon Theme</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
